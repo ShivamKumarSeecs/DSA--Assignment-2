@@ -7,10 +7,10 @@ A single-file C++17 console application simulating an eBay-style auction marketp
 ## Team Members
 | Name | CMS ID |
 | :--- | :--- |
-| Shivam | 555585 |
-| Sabeeh | 554151 |
-| Danyal | 552124 |
-| Aayan | 570014 |
+| Shivam Kumar | 555585 |
+| Sabeeh Ahmad | 554151 |
+| Danyal Asfar | 552124 |
+| Aayan Siddiqui | 570014 |
 
 ## Features
 - **User Profiles:** Create and switch between accounts to track listed items, active bids, and won items.
